@@ -16,6 +16,7 @@ Repositorio con las entregas del curso Data Science I de Coderhouse, desarrollad
 | Carpeta | Entrega | Contenido |
 |---|---|---|
 | [`PreEntrega_Limpieza_EDA`](PreEntrega_Limpieza_EDA/) | Limpieza y análisis exploratorio | Diagnóstico, limpieza con Pandas y agregaciones `groupby` |
+| [`PreEntrega_Train_Test_Overfitting`](PreEntrega_Train_Test_Overfitting/) | Separación train/test y overfitting | `train_test_split` 80/20, score en train y test, diagnóstico de sobreajuste |
 
 ## Estructura
 
@@ -25,6 +26,7 @@ proyectos_DataScience_I/
 │   ├── siniestros2022.csv        # Original, sin modificaciones
 │   └── siniestros2022_limpio.csv # Generado por PreEntrega_Limpieza_EDA
 ├── PreEntrega_Limpieza_EDA/      # Una carpeta por entrega, con su notebook y su README
+├── PreEntrega_Train_Test_Overfitting/
 ├── requirements.txt
 └── README.md
 ```
